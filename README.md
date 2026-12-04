@@ -23,3 +23,5 @@ Historical long-term product and engineering reference for the Gexor AI Runtime 
 15. [Implementation Status and Traceability Register](15.%20IMPLEMENTATION-STATUS-AND-TRACEABILITY.md)
 
 For future platform design, lower-level documents should remain consistent with the applicable approved requirements. Original approval fields and historical material are retained; current Android decisions and acceptance are recorded in GEXOR-2.0.
+
+**Current accepted V1 foundation:** GEXOR 1.0.1 / build 123. [Acceptance and phase handoff](https://github.com/sabbuchouhan1199-hub/GEXOR-2.0/blob/main/docs/v1-docs/09-FOUNDATION-ACCEPTANCE-AND-HANDOFF.md). Next milestone: 1.0.2; V2 deferred.
