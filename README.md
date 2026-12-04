@@ -1,9 +1,8 @@
 # Gexor Documentation
 
-The authoritative product and engineering baseline for the Gexor AI Runtime Platform.
-Documents 01–14 define the target product and engineering baseline. Document 15
-reports implementation progress, evidence, gaps, and deviations; it does not
-override or alter any higher-authority requirement.
+Historical long-term product and engineering reference for the Gexor AI Runtime Platform. Documents 01–14 preserve the original platform target; document 15 preserves its original implementation traceability. These documents are not claims about the current native Android implementation.
+
+**Current authority:** [GEXOR-2.0 active V1 documents](https://github.com/sabbuchouhan1199-hub/GEXOR-2.0/tree/main/docs). See [V1 bridge](V1-BASELINE.md) for scope, evidence and version policy.
 
 ## Documentation order
 
@@ -23,6 +22,4 @@ override or alter any higher-authority requirement.
 14. [Operations, Monitoring, and Incident Response](14.%20OPERATIONS-MONITORING-AND-INCIDENT-RESPONSE.md)
 15. [Implementation Status and Traceability Register](15.%20IMPLEMENTATION-STATUS-AND-TRACEABILITY.md)
 
-Lower-level designs must remain consistent with the PRD, FRS, NFRS, system
-architecture, runtime pipeline, and domain model. Approval fields remain pending
-until reviewed by the named owners.
+For future platform design, lower-level documents should remain consistent with the applicable approved requirements. Original approval fields and historical material are retained; current Android decisions and acceptance are recorded in GEXOR-2.0.
